@@ -1,34 +1,41 @@
-Sur cette page, vous trouverez la procédure pour installer la base de données en ligne sur votre serveur.
+# Database Installation Guide
 
-## Matériel requis
- - Un serveur web sur SmarterASP.NET
- - un ficher script.sql contenant le script de création de la base de données
- - un connexion internet
+On this page, you will find the procedure for installing the online database on your server.
+
+## Required Hardware
+
+- A web server on SmarterASP.NET
+- A script.sql file containing the database creation script
+- Internet access
 
 ## Installation
 
-Pour installer la base de données, vous devez vous connecter à votre compte SmarterASP.NET et accéder à votre base de données. Vous pouvez accéder à votre base de données en cliquant sur "Control panel" dans la page d'accueil de votre compte :
+To install the database, you need to log in to your SmarterASP.NET account and access your database. You can access your database by clicking on "Control Panel" on your account's homepage:
 
-![controlPanel](../../images/controlPanel.png)
+![controlPanel](./images/controlPanel.png)
 
-Vous arriverez sur une page qui ressemble à ceci, cliquez sur "Databases" et sélectionnez la type de votre base de données :
-![databases](../../images/databases.png)
+You will be taken to a page that looks like this; click on "Databases" and select the type of your database:
 
-Vous cliquerez ensuite sur "Restore Database" pour accéder à votre base de données :
-![Restore Database](../../images/restore.png)
+![databases](./images/databases.png)
 
-Vous pourrez ensuite sélectionner le fichier script.sql de création de la base de donné, et cliquer sur "Upload"  et cliquer sur "Restore" pour installer la base de données :
-![upload_store](../../images/upload_store.png)
+Next, click on "Restore Database" to access your database:
 
-## Gérer la base de données avec phpMyAdmin
+![Restore Database](./images/restore.png)
 
-Vous pouvez gérer votre base de données avec phpMyAdmin. Pour y accéder, vous devez cliquer sur "phpMyAdmin" dans l'onget "Databases" de votre compte SmarterASP.NET :
+You can then select the script.sql file for creating the database and click "Upload," then click "Restore" to install the database:
 
-![phpMyAdmin](../../images/phpMyAdmin.png)
+![upload_store](./images/upload_store.png)
 
-Pour vous connecter à phpMyAdmin, vous devez utiliser les informations de connexion de votre base de données que vous trouverez dans l'onglet "Databases" de votre compte SmarterASP.NET, remplacez "YOUR_DB_PASSWORD" par le mot de passe de votre base de données :
-![connexion](../../images/connexion.png)
+## Managing the Database with phpMyAdmin
 
-Vous pourrez ensuite gérer votre base de données avec phpMyAdmin  dans votre navigateur internet :
-![phpMyAdmin login](../../images/phpMyAdminLogin.png)
+You can manage your database with phpMyAdmin. To access it, click on "phpMyAdmin" in the "Databases" tab of your SmarterASP.NET account:
 
+![phpMyAdmin](./images/phpMyAdmin.png)
+
+To log in to phpMyAdmin, use the login information for your database, which you can find in the "Databases" tab of your SmarterASP.NET account. Replace "YOUR_DB_PASSWORD" with your database password:
+
+![connexion](./images/connexion.png)
+
+You can then manage your database with phpMyAdmin in your web browser:
+
+![phpMyAdmin login](./images/phpMyAdminLogin.png)
